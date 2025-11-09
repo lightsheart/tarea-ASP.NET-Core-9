@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/tareadp.Api.props" />
+</Project>

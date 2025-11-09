@@ -1,0 +1,6 @@
+@tareadp.Api_HostAddress = http://localhost:5110
+
+GET {{ tareadp.Api_HostAddress }}/weatherforecast/
+Accept: application/json
+
+###

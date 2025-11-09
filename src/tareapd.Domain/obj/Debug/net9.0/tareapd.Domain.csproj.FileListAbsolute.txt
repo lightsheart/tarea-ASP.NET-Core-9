@@ -1,0 +1,11 @@
+/Users/lightsheart/Downloads/tareap/src/tareapd.Domain/bin/Debug/net9.0/tareapd.Domain.deps.json
+/Users/lightsheart/Downloads/tareap/src/tareapd.Domain/bin/Debug/net9.0/tareapd.Domain.dll
+/Users/lightsheart/Downloads/tareap/src/tareapd.Domain/bin/Debug/net9.0/tareapd.Domain.pdb
+/Users/lightsheart/Downloads/tareap/src/tareapd.Domain/obj/Debug/net9.0/tareapd.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lightsheart/Downloads/tareap/src/tareapd.Domain/obj/Debug/net9.0/tareapd.Domain.AssemblyInfoInputs.cache
+/Users/lightsheart/Downloads/tareap/src/tareapd.Domain/obj/Debug/net9.0/tareapd.Domain.AssemblyInfo.cs
+/Users/lightsheart/Downloads/tareap/src/tareapd.Domain/obj/Debug/net9.0/tareapd.Domain.csproj.CoreCompileInputs.cache
+/Users/lightsheart/Downloads/tareap/src/tareapd.Domain/obj/Debug/net9.0/tareapd.Domain.dll
+/Users/lightsheart/Downloads/tareap/src/tareapd.Domain/obj/Debug/net9.0/refint/tareapd.Domain.dll
+/Users/lightsheart/Downloads/tareap/src/tareapd.Domain/obj/Debug/net9.0/tareapd.Domain.pdb
+/Users/lightsheart/Downloads/tareap/src/tareapd.Domain/obj/Debug/net9.0/ref/tareapd.Domain.dll

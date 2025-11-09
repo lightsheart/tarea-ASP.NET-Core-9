@@ -1,0 +1,17 @@
+/Users/lightsheart/Downloads/tareap/src/tareapd.Application/bin/Debug/net9.0/tareapd.Application.deps.json
+/Users/lightsheart/Downloads/tareap/src/tareapd.Application/bin/Debug/net9.0/tareapd.Application.dll
+/Users/lightsheart/Downloads/tareap/src/tareapd.Application/bin/Debug/net9.0/tareapd.Application.pdb
+/Users/lightsheart/Downloads/tareap/src/tareapd.Application/bin/Debug/net9.0/tareapd.Domain.dll
+/Users/lightsheart/Downloads/tareap/src/tareapd.Application/bin/Debug/net9.0/tareapd.Persistence.dll
+/Users/lightsheart/Downloads/tareap/src/tareapd.Application/bin/Debug/net9.0/tareapd.Persistence.pdb
+/Users/lightsheart/Downloads/tareap/src/tareapd.Application/bin/Debug/net9.0/tareapd.Domain.pdb
+/Users/lightsheart/Downloads/tareap/src/tareapd.Application/obj/Debug/net9.0/tareapd.Application.csproj.AssemblyReference.cache
+/Users/lightsheart/Downloads/tareap/src/tareapd.Application/obj/Debug/net9.0/tareapd.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lightsheart/Downloads/tareap/src/tareapd.Application/obj/Debug/net9.0/tareapd.Application.AssemblyInfoInputs.cache
+/Users/lightsheart/Downloads/tareap/src/tareapd.Application/obj/Debug/net9.0/tareapd.Application.AssemblyInfo.cs
+/Users/lightsheart/Downloads/tareap/src/tareapd.Application/obj/Debug/net9.0/tareapd.Application.csproj.CoreCompileInputs.cache
+/Users/lightsheart/Downloads/tareap/src/tareapd.Application/obj/Debug/net9.0/tareapd..404FE0D7.Up2Date
+/Users/lightsheart/Downloads/tareap/src/tareapd.Application/obj/Debug/net9.0/tareapd.Application.dll
+/Users/lightsheart/Downloads/tareap/src/tareapd.Application/obj/Debug/net9.0/refint/tareapd.Application.dll
+/Users/lightsheart/Downloads/tareap/src/tareapd.Application/obj/Debug/net9.0/tareapd.Application.pdb
+/Users/lightsheart/Downloads/tareap/src/tareapd.Application/obj/Debug/net9.0/ref/tareapd.Application.dll

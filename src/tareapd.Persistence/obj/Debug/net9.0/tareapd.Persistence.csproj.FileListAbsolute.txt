@@ -1,0 +1,17 @@
+/Users/lightsheart/Downloads/tareap/src/tareapd.Persistence/bin/Debug/net9.0/tareapd.Persistence.deps.json
+/Users/lightsheart/Downloads/tareap/src/tareapd.Persistence/bin/Debug/net9.0/tareapd.Persistence.dll
+/Users/lightsheart/Downloads/tareap/src/tareapd.Persistence/bin/Debug/net9.0/tareapd.Persistence.pdb
+/Users/lightsheart/Downloads/tareap/src/tareapd.Persistence/bin/Debug/net9.0/tareapd.Domain.dll
+/Users/lightsheart/Downloads/tareap/src/tareapd.Persistence/bin/Debug/net9.0/tareapd.Domain.pdb
+/Users/lightsheart/Downloads/tareap/src/tareapd.Persistence/obj/Debug/net9.0/tareapd.Persistence.csproj.AssemblyReference.cache
+/Users/lightsheart/Downloads/tareap/src/tareapd.Persistence/obj/Debug/net9.0/tareapd.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lightsheart/Downloads/tareap/src/tareapd.Persistence/obj/Debug/net9.0/tareapd.Persistence.AssemblyInfoInputs.cache
+/Users/lightsheart/Downloads/tareap/src/tareapd.Persistence/obj/Debug/net9.0/tareapd.Persistence.AssemblyInfo.cs
+/Users/lightsheart/Downloads/tareap/src/tareapd.Persistence/obj/Debug/net9.0/tareapd.Persistence.csproj.CoreCompileInputs.cache
+/Users/lightsheart/Downloads/tareap/src/tareapd.Persistence/obj/Debug/net9.0/tareapd..3C7BE990.Up2Date
+/Users/lightsheart/Downloads/tareap/src/tareapd.Persistence/obj/Debug/net9.0/tareapd.Persistence.dll
+/Users/lightsheart/Downloads/tareap/src/tareapd.Persistence/obj/Debug/net9.0/refint/tareapd.Persistence.dll
+/Users/lightsheart/Downloads/tareap/src/tareapd.Persistence/obj/Debug/net9.0/tareapd.Persistence.pdb
+/Users/lightsheart/Downloads/tareap/src/tareapd.Persistence/obj/Debug/net9.0/ref/tareapd.Persistence.dll
+/Users/lightsheart/Downloads/tareap/src/tareapd.Persistence/bin/Debug/net9.0/tareapd.Persistence.runtimeconfig.json
+/Users/lightsheart/Downloads/tareap/src/tareapd.Persistence/obj/Debug/net9.0/tareapd.Persistence.genruntimeconfig.cache
